@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "name": "aipmo-email-notifications",
+  "functions": {
+    "api/**/*.js": {
+      "runtime": "nodejs18.x"
+    }
+  },
+  "env": {
+    "RESEND_API_KEY": "@resend-api-key",
+    "FROM_EMAIL": "@from-email"
+  }
+}

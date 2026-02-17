@@ -1,0 +1,20 @@
+{
+  "name": "aipmo-email-notifications",
+  "version": "1.0.0",
+  "description": "Automated email notifications for AIPMO project completions via Linear webhooks",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "vercel build",
+    "test": "node test/webhook-test.js"
+  },
+  "keywords": ["linear", "webhook", "email", "notifications", "vercel", "aipmo"],
+  "author": "VTK Team",
+  "license": "MIT",
+  "dependencies": {
+    "resend": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0"
+  }
+}
